@@ -1,0 +1,36 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+
+# Tool and notebook caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+
+# Keep directory markers, exclude datasets and generated run artifacts
+/data/*
+!/data/.gitkeep
+/results/*
+!/results/.gitkeep
+/checkpoints/*
+!/checkpoints/.gitkeep
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
